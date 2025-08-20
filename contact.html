@@ -1,0 +1,80 @@
+<html lang="en">
+<head>
+<title>Portfolio</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+    /* Internal CSS */
+    h1 {
+        color: #004080;
+        text-align: center;
+    }
+    .highlight {
+        background: yellow;
+        padding: 3px 6px;
+        border-radius: 3px;
+    }
+    .container {
+        max-width: 500px;
+        margin: 40px auto;
+        padding: 20px;
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        }
+</style>
+</head>
+<body>
+<header> <!-- HTML5 header: contains introductory content-->
+<h1 style="border-bottom: 2px solid #f3f4f4; padding-bottom: 5px;">Contact</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="proj.html">Projects</a>
+<a href="contact.html">Contact</a>
+
+</nav></header>
+<main>
+    <h2 style="text-align:center;color: #004080;">Get in Touch</h2>
+    <form >
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" name="contact" placeholder="e.g. 9876543210" pattern="[0-9]{10}" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <input type="submit" value="Send Message">
+    </form>
+    <div class="container">
+    
+    <h3>Phone: +91 9876543210</h3>
+    <h3>Email: <a href="mailto:praneeth5155@gmail.com">praneeth5155@gmail.com</a></h3>
+    </div>
+</div>
+</main>
+
+<footer > <!-- Footer is used to display content at the bottom of the page -->
+<div class="footer-content">
+<h1 style="color: #004080;text-align: center; ">Address</h1>
+<ul id="ll">
+<h3>Office</h3>
+<h4>
+            Palaniappa Bags Manufacturers<br/>
+            No: 19/13, Sarmian Sahib Street,<br/>
+            Near Old Busstand,<br/>
+            Tirupur. Pincode: 641604
+        </h4>
+<h3>Residence:</h3>
+<h4>
+            No: 4, Jammanai Street,<br/>
+            Behind Old Busstand,<br/>
+            Tirupur. Pincode: 641604
+        </h4>
+</ul></div>
+</footer>
